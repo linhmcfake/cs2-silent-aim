@@ -1,9 +1,10 @@
-# silentaim
+# cs2-silent-aim
 
-External command-angle writer for Counter-Strike 2. A 64-bit DLL is mapped into
-`cs2.exe` by a manual PE mapper, detours the client's command-build site, and
-rewrites the outgoing `CUserCmd` view angles when the aim key is held. The camera
-field is never written, so the crosshair stays where the player points it.
+CS2 silent aim: an external command-angle writer for Counter-Strike 2. A 64-bit
+DLL is mapped into `cs2.exe` by a manual PE mapper, detours the client's
+command-build site, and rewrites the outgoing `CUserCmd` view angles when the aim
+key is held. The camera field is never written, so the crosshair stays where the
+player points it.
 
 No overlay, no ImGui, no menu process. The module is one aim producer thread, one
 entity walk, one detour.
