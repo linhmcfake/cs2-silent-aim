@@ -1,0 +1,15 @@
+{
+  "_v": 2,
+  "aim.enabled": true,
+  "aim.key": 1,
+  "aim.hold": true,
+  "aim.fov": 12.0000,
+  "aim.smooth": 0.0000,
+  "aim.bone": 6,
+  "aim.teamCheck": true,
+  "aim.noRecoil": false,
+  "aim.rcs": true,
+  "aim.autoFire": false,
+  "aim.fireDelay": 0.0600,
+  "_end": 0
+}
